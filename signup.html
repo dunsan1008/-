@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LION-TRACK 회원가입</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#f5f3ff] flex justify-center items-center min-h-screen p-4">
+
+  <div class="w-full md:max-w-lg bg-white rounded-[16px] shadow-[0_4px_24px_rgba(0,0,0,0.08)] p-10">
+    
+    <div class="mb-8">
+      <h1 class="text-[28px] font-bold text-[#7c3aed]">🦁 LION-TRACK</h1>
+      <p class="text-[#6b7280] text-[14px]">멋쟁이사자처럼 14기 회원가입</p>
+    </div>
+
+    <form action="dashboard.html" method="POST" class="space-y-5">
+      
+      <fieldset class="border-none p-0">
+        <legend class="text-[14px] font-bold text-[#374151] mb-4 underline decoration-[#7c3aed] decoration-2 underline-offset-4">기본 정보</legend>
+        
+        <div class="space-y-4">
+          <div>
+            <label for="userName" class="block text-[14px] font-bold text-[#374151] mb-1.5">이름</label>
+            <input type="text" id="userName" name="userName" placeholder="성함을 입력하세요" required
+                   class="w-full px-4 py-3 border-[1.5px] border-[#e5e7eb] rounded-lg text-[15px] focus:outline-none focus:border-[#7c3aed] focus:ring-3 focus:ring-purple-100">
+          </div>
+
+          <div>
+            <label for="email" class="block text-[14px] font-bold text-[#374151] mb-1.5">이메일</label>
+            <input type="email" id="email" name="email" placeholder="lion@example.com" required
+                   class="w-full px-4 py-3 border-[1.5px] border-[#e5e7eb] rounded-lg text-[15px] focus:outline-none focus:border-[#7c3aed] focus:ring-3 focus:ring-purple-100">
+          </div>
+
+          <div>
+            <label for="pw" class="block text-[14px] font-bold text-[#374151] mb-1.5">비밀번호</label>
+            <input type="password" id="pw" name="password" minlength="8" placeholder="8자 이상" required
+                   class="w-4/5 md:w-full px-4 py-3 border-[1.5px] border-[#e5e7eb] rounded-lg text-[15px] focus:outline-none focus:border-[#7c3aed] focus:ring-3 focus:ring-purple-100">
+          </div>
+
+          <div>
+            <label for="pwConfirm" class="block text-[14px] font-bold text-[#374151] mb-1.5">비밀번호 확인</label>
+            <input type="password" id="pwConfirm" name="pwConfirm" placeholder="다시 입력" required
+                   class="w-full px-4 py-3 border-[1.5px] border-[#e5e7eb] rounded-lg text-[15px] focus:outline-none focus:border-[#7c3aed] focus:ring-3 focus:ring-purple-100">
+          </div>
+        </div>
+      </fieldset>
+
+      <hr class="border-gray-100 my-2">
+
+      <fieldset class="border-none p-0">
+        <legend class="text-[14px] font-bold text-[#374151] mb-4 underline decoration-[#7c3aed] decoration-2 underline-offset-4">세션 정보</legend>
+        
+        <div class="space-y-5">
+          <div>
+            <span class="block text-[14px] font-bold text-[#374151] mb-2">희망 트랙</span>
+            <div class="flex flex-row gap-6">
+              <label class="flex items-center gap-2 text-[14px] cursor-pointer">
+                <input type="radio" name="track" value="FE" class="w-4 h-4 accent-[#7c3aed]"> 프론트엔드
+              </label>
+              <label class="flex items-center gap-2 text-[14px] cursor-pointer">
+                <input type="radio" name="track" value="BE" class="w-4 h-4 accent-[#7c3aed]"> 백엔드
+              </label>
+              <label class="flex items-center gap-2 text-[14px] cursor-pointer">
+                <input type="radio" name="track" value="DE" class="w-4 h-4 accent-[#7c3aed]"> 디자인
+              </label>
+            </div>
+          </div>
+
+          <div>
+            <span class="block text-[14px] font-bold text-[#374151] mb-2">관심 기술</span>
+            <div class="grid grid-cols-2 gap-3">
+              <label class="flex items-center gap-2 text-[14px] cursor-pointer">
+                <input type="checkbox" id="tech1" name="tech" class="w-4 h-4 accent-[#7c3aed]"> React
+              </label>
+              <label class="flex items-center gap-2 text-[14px] cursor-pointer">
+                <input type="checkbox" id="tech2" name="tech" class="w-4 h-4 accent-[#7c3aed]"> Vue.js
+              </label>
+              <label class="flex items-center gap-2 text-[14px] cursor-pointer">
+                <input type="checkbox" id="tech3" name="tech" class="w-4 h-4 accent-[#7c3aed]"> Next.js
+              </label>
+              <label class="flex items-center gap-2 text-[14px] cursor-pointer">
+                <input type="checkbox" id="tech4" name="tech" class="w-4 h-4 accent-[#7c3aed]"> Tailwind
+              </label>
+            </div>
+          </div>
+
+          <div class="mt-2">
+            <label for="agree" class="flex items-center gap-2 text-[14px] cursor-pointer font-medium">
+              <input type="checkbox" id="agree" name="agree" required class="w-4 h-4 accent-[#7c3aed]">
+              (필수) 약관 및 정보 활용에 동의합니다.
+            </label>
+          </div>
+        </div>
+      </fieldset>
+
+      <div class="pt-4">
+        <button type="submit" 
+                class="w-full bg-[#7c3aed] text-white font-bold py-[13px] rounded-lg text-[16px]
+                       transition-all duration-300 hover:bg-[#5B21B6] hover:shadow-md cursor-pointer">
+          가입하기
+        </button>
+        <button type="button" onclick="location.href='login.html'"
+                class="w-full mt-2 bg-white text-[#7c3aed] border-[1.5px] border-[#7c3aed] font-bold py-[13px] rounded-lg text-[16px]
+                       transition-all duration-300 hover:bg-[#ede9fe] cursor-pointer">
+          취소
+        </button>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>
